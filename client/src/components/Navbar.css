@@ -1,0 +1,79 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.5rem;
+  background: #2d2d2d;
+  border-bottom: 2px solid #CFB87C;
+}
+
+.navbar-wordmark {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar-wordmark:hover {
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #CFB87C;
+}
+
+.navbar-btn-outline:hover {
+  background: rgba(207, 184, 124, 0.15);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar-btn-primary {
+  background: #CFB87C;
+  color: #1a1a1a;
+  border: 1px solid #CFB87C;
+}
+
+.navbar-btn-primary:hover {
+  background: #c4ab6a;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.75rem 1rem;
+  }
+  .navbar-wordmark {
+    font-size: 1.125rem;
+  }
+  .navbar-btn {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
